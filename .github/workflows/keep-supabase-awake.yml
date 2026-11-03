@@ -1,0 +1,15 @@
+# Supabase free projects pause after a week without activity, which empties the store.
+# This pings the store database every 3 days so it stays active.
+name: Keep store database awake
+on:
+  schedule:
+    - cron: "17 6 */3 * *"
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Supabase
+        run: |
+          curl -fsS "https://rdrksssxgeicwlcednsb.supabase.co/rest/v1/services?select=id&limit=1" \
+            -H "apikey: sb_publishable_kchpnnH6nzx2gR2ISvDpoQ_yFlorAwg" -o /dev/null -w "%{http_code}\n"
