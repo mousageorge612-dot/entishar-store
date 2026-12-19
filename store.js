@@ -115,16 +115,38 @@
     t = setTimeout(() => { state.q = e.target.value; renderGrid(); }, 120);
   });
 
-  async function load() {
-    const [svc, cats, set] = await Promise.all([
+  // Live data from Supabase; if the database is paused or slow, fall back to the
+  // snapshot that the daily GitHub Action saves in data/snapshot.json.
+  async function fetchLive() {
+    const timeout = new Promise((_, rej) => setTimeout(() => rej(new Error("timeout")), 8000));
+    const [svc, cats, set] = await Promise.race([Promise.all([
       sb.from("services").select("*").eq("visible", true).order("featured", { ascending: false }).order("sort").order("created_at"),
       sb.from("categories").select("*").order("sort").order("created_at"),
       sb.from("settings").select("*")
-    ]);
+    ]), timeout]);
     if (svc.error || cats.error) throw svc.error || cats.error;
-    state.services = svc.data || [];
-    state.cats = cats.data || [];
-    (set.data || []).forEach((r) => (state.settings[r.key] = r.value));
+    if (!(svc.data || []).length) throw new Error("no services");
+    return { services: svc.data, categories: cats.data || [], settings: set.data || [] };
+  }
+
+  async function fetchSnapshot() {
+    const r = await fetch("data/snapshot.json", { cache: "no-cache" });
+    if (!r.ok) throw new Error("snapshot " + r.status);
+    const d = await r.json();
+    const services = (d.services || []).filter((x) => x.visible !== false);
+    if (!services.length) throw new Error("empty snapshot");
+    services.sort((a, b) => (b.featured === true) - (a.featured === true) || (a.sort || 0) - (b.sort || 0));
+    const categories = (d.categories || []).slice().sort((a, b) => (a.sort || 0) - (b.sort || 0));
+    return { services, categories, settings: d.settings || [] };
+  }
+
+  async function load() {
+    let data;
+    try { data = await fetchLive(); }
+    catch (e) { console.warn("live data unavailable, using snapshot", e); data = await fetchSnapshot(); }
+    state.services = data.services;
+    state.cats = data.categories;
+    data.settings.forEach((r) => (state.settings[r.key] = r.value));
     applySettings();
     renderChips();
     renderGrid();
