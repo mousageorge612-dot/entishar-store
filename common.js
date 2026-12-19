@@ -61,7 +61,7 @@ window.Store = (function () {
   function iconHTML(s, cls) {
     const url = safeUrl(s.icon_url);
     return '<span class="' + (cls || "svc-icon") + '">' + (url
-      ? '<img src="' + esc(url) + '" alt="" loading="lazy" referrerpolicy="no-referrer">'
+      ? '<img src="' + esc(url) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">'
       : '<span class="svc-initials">' + esc(initials(s.name)) + "</span>") + "</span>";
   }
 
@@ -73,8 +73,8 @@ window.Store = (function () {
   function coverHTML(s) {
     const url = safeUrl(s.cover_url);
     return '<div class="svc-cover" style="' + coverStyle(s) + '">' +
-      (url ? '<img src="' + esc(url) + '" alt="" loading="lazy" referrerpolicy="no-referrer">'
-           : '<span class="cover-fallback" aria-hidden="true">' + (safeUrl(s.icon_url) ? '<img src="' + esc(s.icon_url) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : "") + "</span>") +
+      (url ? '<img src="' + esc(url) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">'
+           : '<span class="cover-fallback" aria-hidden="true">' + (safeUrl(s.icon_url) ? '<img src="' + esc(s.icon_url) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : "") + "</span>") +
       (s.badge ? '<span class="svc-badge">' + esc(s.badge) + "</span>" : "") +
       "</div>";
   }
