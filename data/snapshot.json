@@ -1,0 +1,1760 @@
+{
+  "services": [
+    {
+      "id": "c2b3033a-5a58-4337-a797-998f79f96149",
+      "name": "ChatGPT Plus",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "حساب جاهز خاص",
+          "price": "22$"
+        },
+        {
+          "label": "شهر على إيميلك + تجديد",
+          "price": "25$"
+        },
+        {
+          "label": "6 أشهر",
+          "price": "90$"
+        },
+        {
+          "label": "12 شهر",
+          "price": "157$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=chatgpt.com&sz=256",
+      "cover_url": "",
+      "accent": "#10a37f",
+      "visible": true,
+      "featured": false,
+      "sort": 1,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T18:55:40.457248+00:00"
+    },
+    {
+      "id": "8b1107db-0061-48b1-a964-a2e1ea648300",
+      "name": "Claude Pro",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "3 أشهر",
+          "price": "59$"
+        },
+        {
+          "label": "6 أشهر",
+          "price": "100$"
+        },
+        {
+          "label": "12 شهر",
+          "price": "187$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=claude.ai&sz=256",
+      "cover_url": "",
+      "accent": "#d97757",
+      "visible": true,
+      "featured": false,
+      "sort": 2,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T18:55:40.458435+00:00"
+    },
+    {
+      "id": "5fe15011-6b3b-41fb-b3bf-1cf2377b37f8",
+      "name": "Claude Max",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "Max 5× / شهر",
+          "price": "100$"
+        },
+        {
+          "label": "Max 20× / شهر",
+          "price": "202$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=claude.ai&sz=256",
+      "cover_url": "",
+      "accent": "#d97757",
+      "visible": true,
+      "featured": false,
+      "sort": 3,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "51bec11f-40bd-47fa-9516-798211132872",
+      "name": "Gemini Pro",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "18 شهر",
+          "price": "12$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=gemini.google.com&sz=256",
+      "cover_url": "",
+      "accent": "#4285f4",
+      "visible": true,
+      "featured": false,
+      "sort": 4,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "8a1c82ba-9fe8-4424-b3c6-efa870a8c746",
+      "name": "Manus Pro",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "80$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=manus.im&sz=256",
+      "cover_url": "",
+      "accent": "#34322d",
+      "visible": true,
+      "featured": false,
+      "sort": 5,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "55f230e4-5357-4013-8c2a-cad62aa2ea34",
+      "name": "Gamma Pro",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "شهر + 4000 Credits",
+          "price": "15$"
+        },
+        {
+          "label": "12 شهر",
+          "price": "64$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=gamma.app&sz=256",
+      "cover_url": "",
+      "accent": "#7c3aed",
+      "visible": true,
+      "featured": false,
+      "sort": 6,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "3ff791d0-f78a-417c-9ae4-110ddd437393",
+      "name": "Lovable",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "شهر",
+          "price": "16$"
+        },
+        {
+          "label": "12 شهر",
+          "price": "75$"
+        },
+        {
+          "label": "Lite Pro",
+          "price": "21$"
+        },
+        {
+          "label": "Pro Lite / 12 شهر",
+          "price": "17$"
+        },
+        {
+          "label": "Pro / 12 شهر",
+          "price": "64$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=lovable.dev&sz=256",
+      "cover_url": "",
+      "accent": "#ff4f7b",
+      "visible": true,
+      "featured": false,
+      "sort": 7,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "246d7638-e112-4e0e-8737-10318ff8c65a",
+      "name": "Cursor Pro",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "100$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=cursor.com&sz=256",
+      "cover_url": "",
+      "accent": "#3b3b3b",
+      "visible": true,
+      "featured": false,
+      "sort": 8,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "10fd917f-7d8c-4a33-a74c-3d4364735051",
+      "name": "Replit Core",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "شهر",
+          "price": "17$"
+        },
+        {
+          "label": "12 شهر",
+          "price": "64$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=replit.com&sz=256",
+      "cover_url": "",
+      "accent": "#f26207",
+      "visible": true,
+      "featured": false,
+      "sort": 9,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "a229ee8f-3ba2-4282-9870-811a0af20dc7",
+      "name": "Higgsfield Pro",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "109$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=higgsfield.ai&sz=256",
+      "cover_url": "",
+      "accent": "#9ae600",
+      "visible": true,
+      "featured": false,
+      "sort": 10,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "ed65f753-af4e-4e4f-aaeb-196172ac6d39",
+      "name": "Runway Pro",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "55$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=runwayml.com&sz=256",
+      "cover_url": "",
+      "accent": "#2b2b2b",
+      "visible": true,
+      "featured": false,
+      "sort": 11,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "411b5fd5-fb7e-43e7-bb85-e009522e3e39",
+      "name": "Kling AI",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "شهر + 750–1100 Credits",
+          "price": "16$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=klingai.com&sz=256",
+      "cover_url": "",
+      "accent": "#00c2a8",
+      "visible": true,
+      "featured": false,
+      "sort": 12,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "8f02f3df-3adb-4c39-ac39-711c2fe677b4",
+      "name": "Google Antigravity",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "Manager / 12 شهر",
+          "price": "21$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=antigravity.google&sz=256",
+      "cover_url": "",
+      "accent": "#4285f4",
+      "visible": true,
+      "featured": false,
+      "sort": 13,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "53e7e357-2ff2-43a4-b47f-2f49f6d09fcf",
+      "name": "PostHog Scale",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "41$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=posthog.com&sz=256",
+      "cover_url": "",
+      "accent": "#f54e00",
+      "visible": true,
+      "featured": false,
+      "sort": 14,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "e08e0b12-6158-45fe-9ec0-cd0193c0fe91",
+      "name": "Jam Team",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "10 Seats / 12 شهر",
+          "price": "47$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=jam.dev&sz=256",
+      "cover_url": "",
+      "accent": "#e94dd1",
+      "visible": true,
+      "featured": false,
+      "sort": 15,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "ee393e89-9dc3-4d63-8647-6d94fbe13a64",
+      "name": "Granola Business",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "17$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=granola.ai&sz=256",
+      "cover_url": "",
+      "accent": "#6b8e23",
+      "visible": true,
+      "featured": false,
+      "sort": 16,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "1abf1c1e-4a0e-44e2-b585-80de114e04e9",
+      "name": "Warp Build",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "24$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=warp.dev&sz=256",
+      "cover_url": "",
+      "accent": "#01a4ff",
+      "visible": true,
+      "featured": false,
+      "sort": 17,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "9466f6a6-53e2-4566-8974-33d9554ff4e5",
+      "name": "Railway Hobby",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "33$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=railway.com&sz=256",
+      "cover_url": "",
+      "accent": "#853bce",
+      "visible": true,
+      "featured": false,
+      "sort": 18,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "286b92b6-c080-4dc1-a906-d753c9bbc1bf",
+      "name": "Gumloop Pro",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "28$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=gumloop.com&sz=256",
+      "cover_url": "",
+      "accent": "#ff6b9d",
+      "visible": true,
+      "featured": false,
+      "sort": 19,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "d59a4c11-0bf6-4041-a592-6c5598cdd1e1",
+      "name": "Farmer Pro",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "23$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "",
+      "cover_url": "",
+      "accent": "#2e8b57",
+      "visible": true,
+      "featured": false,
+      "sort": 20,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "f07c55a2-891a-4e4f-bbdf-c9cbaf7a1100",
+      "name": "ChatPRD",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "22$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=chatprd.ai&sz=256",
+      "cover_url": "",
+      "accent": "#3b82f6",
+      "visible": true,
+      "featured": false,
+      "sort": 21,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "b5019641-93be-489f-a5b3-b7c888f02ef1",
+      "name": "Linear Business",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "41$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=linear.app&sz=256",
+      "cover_url": "",
+      "accent": "#5e6ad2",
+      "visible": true,
+      "featured": false,
+      "sort": 22,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "4ee3b4b0-e444-4f40-8bb0-bf6a5687a92c",
+      "name": "Magic Patterns Starter",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "22$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=magicpatterns.com&sz=256",
+      "cover_url": "",
+      "accent": "#8b5cf6",
+      "visible": true,
+      "featured": false,
+      "sort": 23,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "f4b72836-435e-44d1-bf97-8ad5f132f403",
+      "name": "Mobbin",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "10 Seats / 12 شهر",
+          "price": "23$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=mobbin.com&sz=256",
+      "cover_url": "",
+      "accent": "#1c1c1c",
+      "visible": true,
+      "featured": false,
+      "sort": 24,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "6569eac6-3315-4573-a0cb-be1a5fac7236",
+      "name": "Wispr Flow Pro",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "39$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=wisprflow.ai&sz=256",
+      "cover_url": "",
+      "accent": "#6d5dfc",
+      "visible": true,
+      "featured": false,
+      "sort": 25,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "9c3c809a-2b88-4302-a792-4e8305d86f8f",
+      "name": "N8N Starter",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "35$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=n8n.io&sz=256",
+      "cover_url": "",
+      "accent": "#ea4b71",
+      "visible": true,
+      "featured": false,
+      "sort": 26,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "afecea42-e0ff-42fb-9b78-661efde52c51",
+      "name": "Notion Business",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "3 أشهر",
+          "price": "9$"
+        },
+        {
+          "label": "12 شهر",
+          "price": "33$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=notion.so&sz=256",
+      "cover_url": "",
+      "accent": "#2f2f2f",
+      "visible": true,
+      "featured": false,
+      "sort": 27,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "6f4288ee-307c-4b79-9c0e-30f185cd0f42",
+      "name": "Notion Edu Plus",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "31$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=notion.so&sz=256",
+      "cover_url": "",
+      "accent": "#2f2f2f",
+      "visible": true,
+      "featured": false,
+      "sort": 28,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "838721dc-8cc3-4077-82c2-f8b6e3cce49e",
+      "name": "Supabase Pro",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "52$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=supabase.com&sz=256",
+      "cover_url": "",
+      "accent": "#3ecf8e",
+      "visible": true,
+      "featured": false,
+      "sort": 29,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "c5d29d8d-b015-48f4-9d23-0b614aa147ef",
+      "name": "Supercut Pro",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "10 Seats / 12 شهر",
+          "price": "52$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=supercut.ai&sz=256",
+      "cover_url": "",
+      "accent": "#6366f1",
+      "visible": true,
+      "featured": false,
+      "sort": 30,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "497a6a6f-9eda-428e-b04d-6c05b7a5c91c",
+      "name": "Resend Pro",
+      "category_id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "52$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=resend.com&sz=256",
+      "cover_url": "",
+      "accent": "#1f1f1f",
+      "visible": true,
+      "featured": false,
+      "sort": 31,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "270cd0f3-5a79-49c7-8347-2173c8526af6",
+      "name": "Adobe Creative Cloud",
+      "category_id": "f1d4fbe8-d91a-440c-8d94-e656319df95f",
+      "summary": "",
+      "details": "✨ جميع التطبيقات\n✨ Firefly Credits\n✨ تفعيل أو تجديد حسب الخطة المتوفرة",
+      "plans": [
+        {
+          "label": "شهر",
+          "price": "16$"
+        },
+        {
+          "label": "3 أشهر",
+          "price": "49$"
+        },
+        {
+          "label": "6 أشهر",
+          "price": "90$"
+        },
+        {
+          "label": "12 شهر",
+          "price": "157$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=adobe.com&sz=256",
+      "cover_url": "",
+      "accent": "#eb1000",
+      "visible": true,
+      "featured": false,
+      "sort": 32,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "a998d388-bd6b-4c2d-b488-05d2714a59b2",
+      "name": "Canva Pro",
+      "category_id": "f1d4fbe8-d91a-440c-8d94-e656319df95f",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "3$"
+        },
+        {
+          "label": "36 شهر",
+          "price": "5$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=canva.com&sz=256",
+      "cover_url": "",
+      "accent": "#00c4cc",
+      "visible": true,
+      "featured": false,
+      "sort": 33,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "28013992-4604-4964-9442-ebab1f7af1a1",
+      "name": "CapCut Pro",
+      "category_id": "f1d4fbe8-d91a-440c-8d94-e656319df95f",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "شهر",
+          "price": "6$"
+        },
+        {
+          "label": "3 أشهر",
+          "price": "21$"
+        },
+        {
+          "label": "6 أشهر",
+          "price": "39$"
+        },
+        {
+          "label": "12 شهر",
+          "price": "59$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=capcut.com&sz=256",
+      "cover_url": "",
+      "accent": "#1f1f1f",
+      "visible": true,
+      "featured": false,
+      "sort": 34,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "e51ad5af-5757-4941-95e3-1e2faa8c51e8",
+      "name": "Figma",
+      "category_id": "f1d4fbe8-d91a-440c-8d94-e656319df95f",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "حساب جاهز / 12 شهر",
+          "price": "21$"
+        },
+        {
+          "label": "على إيميلك / 12 شهر",
+          "price": "23$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=figma.com&sz=256",
+      "cover_url": "",
+      "accent": "#a259ff",
+      "visible": true,
+      "featured": false,
+      "sort": 35,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "b2c8a240-6529-4cd6-8f3f-ac0c2aa9bfb7",
+      "name": "Filmora 14",
+      "category_id": "f1d4fbe8-d91a-440c-8d94-e656319df95f",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "23$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=filmora.wondershare.com&sz=256",
+      "cover_url": "",
+      "accent": "#00d1a0",
+      "visible": true,
+      "featured": false,
+      "sort": 36,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "80aac506-3433-48c7-b849-2fa80b3d6db3",
+      "name": "Lumion Education Pro",
+      "category_id": "f1d4fbe8-d91a-440c-8d94-e656319df95f",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "23$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=lumion.com&sz=256",
+      "cover_url": "",
+      "accent": "#0b5cff",
+      "visible": true,
+      "featured": false,
+      "sort": 37,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "86891518-62e1-4071-a034-d6a656a15429",
+      "name": "ElevenLabs Creator",
+      "category_id": "f1d4fbe8-d91a-440c-8d94-e656319df95f",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "شهر",
+          "price": "19$"
+        },
+        {
+          "label": "3 أشهر",
+          "price": "33$"
+        },
+        {
+          "label": "12 شهر",
+          "price": "64$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=elevenlabs.io&sz=256",
+      "cover_url": "",
+      "accent": "#2a2a2a",
+      "visible": true,
+      "featured": false,
+      "sort": 38,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "ce41d9cf-4395-4af5-913a-a1d8c39d21e2",
+      "name": "HeyGen Pro",
+      "category_id": "f1d4fbe8-d91a-440c-8d94-e656319df95f",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "3 أشهر",
+          "price": "28$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=heygen.com&sz=256",
+      "cover_url": "",
+      "accent": "#7559ff",
+      "visible": true,
+      "featured": false,
+      "sort": 39,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "694d9299-4710-47c0-ac06-614a8e372782",
+      "name": "iLovePDF AI",
+      "category_id": "f1d4fbe8-d91a-440c-8d94-e656319df95f",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "14$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=ilovepdf.com&sz=256",
+      "cover_url": "",
+      "accent": "#e5322d",
+      "visible": true,
+      "featured": false,
+      "sort": 40,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "3e014a47-b4ad-49e6-8e69-b8ff85b2295c",
+      "name": "PicsArt Pro",
+      "category_id": "f1d4fbe8-d91a-440c-8d94-e656319df95f",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "شهر",
+          "price": "7$"
+        },
+        {
+          "label": "12 شهر",
+          "price": "25$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=picsart.com&sz=256",
+      "cover_url": "",
+      "accent": "#c209c1",
+      "visible": true,
+      "featured": false,
+      "sort": 41,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "e670f0e9-e2e9-4db5-8d0d-495756c03fe2",
+      "name": "PicsArt Plus",
+      "category_id": "f1d4fbe8-d91a-440c-8d94-e656319df95f",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "شهر",
+          "price": "6$"
+        },
+        {
+          "label": "12 شهر",
+          "price": "22$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=picsart.com&sz=256",
+      "cover_url": "",
+      "accent": "#c209c1",
+      "visible": true,
+      "featured": false,
+      "sort": 42,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "2379ec70-bdda-4e23-a3d8-92ccd661f105",
+      "name": "CamScanner",
+      "category_id": "f1d4fbe8-d91a-440c-8d94-e656319df95f",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "17$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=camscanner.com&sz=256",
+      "cover_url": "",
+      "accent": "#19bc9c",
+      "visible": true,
+      "featured": false,
+      "sort": 43,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "8d4c18f1-76cb-415b-8499-dfa1e89502f0",
+      "name": "Microsoft Copilot Premium",
+      "category_id": "a1f35736-993f-4ee2-87cf-b68c514fa24f",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "28$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=copilot.microsoft.com&sz=256",
+      "cover_url": "",
+      "accent": "#0078d4",
+      "visible": true,
+      "featured": false,
+      "sort": 44,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "73022346-0cea-4d12-93fb-cdba9b8c6e47",
+      "name": "Microsoft 365",
+      "category_id": "a1f35736-993f-4ee2-87cf-b68c514fa24f",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "15$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=microsoft365.com&sz=256",
+      "cover_url": "",
+      "accent": "#d83b01",
+      "visible": true,
+      "featured": false,
+      "sort": 45,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "558713d0-6d96-48ff-8aa3-936fcf30bd5e",
+      "name": "Microsoft 365 + Copilot Pro",
+      "category_id": "a1f35736-993f-4ee2-87cf-b68c514fa24f",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "25$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=microsoft365.com&sz=256",
+      "cover_url": "",
+      "accent": "#d83b01",
+      "visible": true,
+      "featured": false,
+      "sort": 46,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "2512787c-89bf-4dc0-8e05-5719551df873",
+      "name": "Microsoft 365 Admin Premium",
+      "category_id": "a1f35736-993f-4ee2-87cf-b68c514fa24f",
+      "summary": "",
+      "details": "Admin Account + 5 دعوات",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "49$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=microsoft365.com&sz=256",
+      "cover_url": "",
+      "accent": "#d83b01",
+      "visible": true,
+      "featured": false,
+      "sort": 47,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "2eab46b7-f8ec-4ca5-9fe9-74d523dc475f",
+      "name": "Office 2024",
+      "category_id": "a1f35736-993f-4ee2-87cf-b68c514fa24f",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "مدى الحياة",
+          "price": "17$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=office.com&sz=256",
+      "cover_url": "",
+      "accent": "#d83b01",
+      "visible": true,
+      "featured": false,
+      "sort": 48,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "f1d38a1d-1ba3-48a3-9768-86f0b39a777b",
+      "name": "Office 2019 / 2021",
+      "category_id": "a1f35736-993f-4ee2-87cf-b68c514fa24f",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "مدى الحياة",
+          "price": "14$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=office.com&sz=256",
+      "cover_url": "",
+      "accent": "#d83b01",
+      "visible": true,
+      "featured": false,
+      "sort": 49,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "fcf5b9ef-6284-4bf3-9658-6b66ff111f30",
+      "name": "Windows 10 / 11",
+      "category_id": "a1f35736-993f-4ee2-87cf-b68c514fa24f",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "تفعيل مدى الحياة",
+          "price": "7$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=256",
+      "cover_url": "",
+      "accent": "#0078d4",
+      "visible": true,
+      "featured": false,
+      "sort": 50,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "4341d7fd-f2a5-44a7-b214-246a5d79ba32",
+      "name": "Windows Server",
+      "category_id": "a1f35736-993f-4ee2-87cf-b68c514fa24f",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "تفعيل مدى الحياة",
+          "price": "7$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=256",
+      "cover_url": "",
+      "accent": "#0078d4",
+      "visible": true,
+      "featured": false,
+      "sort": 51,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "a39f9220-d436-426b-adf0-b922c91d6d19",
+      "name": "Zoom Pro",
+      "category_id": "a1f35736-993f-4ee2-87cf-b68c514fa24f",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "أسبوعان",
+          "price": "7$"
+        },
+        {
+          "label": "شهر",
+          "price": "11$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=zoom.us&sz=256",
+      "cover_url": "",
+      "accent": "#0b5cff",
+      "visible": true,
+      "featured": false,
+      "sort": 52,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "74d0b8fb-961d-4235-847e-c71c2c588c47",
+      "name": "Autodesk",
+      "category_id": "3b64c9b8-ec97-4a0a-9717-a410200e5f0b",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "17$"
+        },
+        {
+          "label": "36 شهر",
+          "price": "33$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=autodesk.com&sz=256",
+      "cover_url": "",
+      "accent": "#0696d7",
+      "visible": true,
+      "featured": false,
+      "sort": 53,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "330551b9-0985-4190-a087-7bdd2d38d96a",
+      "name": "ExpressVPN",
+      "category_id": "9c492b99-7ad6-4773-a2f4-5a74489c6584",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر / 6 أجهزة",
+          "price": "21$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=expressvpn.com&sz=256",
+      "cover_url": "",
+      "accent": "#da3940",
+      "visible": true,
+      "featured": false,
+      "sort": 54,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "30f67c14-c52c-4bfa-bc9f-7d8b3be2d825",
+      "name": "Surfshark VPN",
+      "category_id": "9c492b99-7ad6-4773-a2f4-5a74489c6584",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "شهران / حتى 10 أجهزة",
+          "price": "12$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=surfshark.com&sz=256",
+      "cover_url": "",
+      "accent": "#1ebfbf",
+      "visible": true,
+      "featured": false,
+      "sort": 55,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "88e27c81-3b5b-4fcb-81b3-98c18d6abda0",
+      "name": "NordVPN",
+      "category_id": "9c492b99-7ad6-4773-a2f4-5a74489c6584",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "3 أشهر",
+          "price": "11$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=nordvpn.com&sz=256",
+      "cover_url": "",
+      "accent": "#4687ff",
+      "visible": true,
+      "featured": false,
+      "sort": 56,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "634d372e-01ff-4f24-8b61-f39e268b8ced",
+      "name": "Proton VPN",
+      "category_id": "9c492b99-7ad6-4773-a2f4-5a74489c6584",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "شهر",
+          "price": "6$"
+        },
+        {
+          "label": "12 شهر",
+          "price": "49$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=protonvpn.com&sz=256",
+      "cover_url": "",
+      "accent": "#6d4aff",
+      "visible": true,
+      "featured": false,
+      "sort": 57,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "a971996a-6203-4986-80cc-ca1d7258a798",
+      "name": "Google One",
+      "category_id": "9c492b99-7ad6-4773-a2f4-5a74489c6584",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "16$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=one.google.com&sz=256",
+      "cover_url": "",
+      "accent": "#4285f4",
+      "visible": true,
+      "featured": false,
+      "sort": 58,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "360d349b-cd53-4406-b502-f3f906a59da4",
+      "name": "OneDrive",
+      "category_id": "9c492b99-7ad6-4773-a2f4-5a74489c6584",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "17$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=onedrive.live.com&sz=256",
+      "cover_url": "",
+      "accent": "#0078d4",
+      "visible": true,
+      "featured": false,
+      "sort": 59,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "52298526-228e-4546-8f9c-c1b6089da945",
+      "name": "LinkedIn Career",
+      "category_id": "efd01202-4862-4ec9-b752-7079c544caf6",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "3 أشهر",
+          "price": "14$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=linkedin.com&sz=256",
+      "cover_url": "",
+      "accent": "#0a66c2",
+      "visible": true,
+      "featured": false,
+      "sort": 60,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "4e623835-cf72-4f92-856b-4010cf0b372d",
+      "name": "LinkedIn Premium",
+      "category_id": "efd01202-4862-4ec9-b752-7079c544caf6",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "شهران",
+          "price": "25$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=linkedin.com&sz=256",
+      "cover_url": "",
+      "accent": "#0a66c2",
+      "visible": true,
+      "featured": false,
+      "sort": 61,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "bfd79dcc-61e0-4045-9d95-1e188332bb78",
+      "name": "Coursera Plus",
+      "category_id": "7f5ab153-134f-4526-9f4c-cf46ccdcbdc5",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "23$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=coursera.org&sz=256",
+      "cover_url": "",
+      "accent": "#0056d2",
+      "visible": true,
+      "featured": false,
+      "sort": 62,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "1acd8426-44eb-475f-9328-bf45b9cfec7c",
+      "name": "edX",
+      "category_id": "7f5ab153-134f-4526-9f4c-cf46ccdcbdc5",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "12 شهر",
+          "price": "17$"
+        }
+      ],
+      "badge": "",
+      "icon_url": "https://www.google.com/s2/favicons?domain=edx.org&sz=256",
+      "cover_url": "",
+      "accent": "#02262b",
+      "visible": true,
+      "featured": false,
+      "sort": 63,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "f89752f1-ff98-413a-a701-60d96d318a7c",
+      "name": "بطاقات فيزا افتراضية",
+      "category_id": "249d2034-392e-4dd2-a8aa-028cbbd738b6",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "",
+          "price": "السعر حسب الطلب"
+        }
+      ],
+      "badge": "",
+      "icon_url": "",
+      "cover_url": "",
+      "accent": "#cd1686",
+      "visible": true,
+      "featured": false,
+      "sort": 64,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "6becfe06-2a36-4db0-9a9f-2614fa7a9ad1",
+      "name": "حسابات دفع إلكتروني",
+      "category_id": "249d2034-392e-4dd2-a8aa-028cbbd738b6",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "",
+          "price": "السعر حسب الطلب"
+        }
+      ],
+      "badge": "",
+      "icon_url": "",
+      "cover_url": "",
+      "accent": "#cd1686",
+      "visible": true,
+      "featured": false,
+      "sort": 65,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "5fcb8120-6313-45ad-b5c9-94ea7ab2d5a9",
+      "name": "زيادة متابعين وتفاعل لجميع المنصات",
+      "category_id": "249d2034-392e-4dd2-a8aa-028cbbd738b6",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "",
+          "price": "السعر حسب الطلب"
+        }
+      ],
+      "badge": "",
+      "icon_url": "",
+      "cover_url": "",
+      "accent": "#cd1686",
+      "visible": true,
+      "featured": false,
+      "sort": 66,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "b8ccc6f0-6d26-4f6b-8a0d-842f73c69f59",
+      "name": "خدمات إعلانية وتسويقية",
+      "category_id": "249d2034-392e-4dd2-a8aa-028cbbd738b6",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "",
+          "price": "السعر حسب الطلب"
+        }
+      ],
+      "badge": "",
+      "icon_url": "",
+      "cover_url": "",
+      "accent": "#cd1686",
+      "visible": true,
+      "featured": false,
+      "sort": 67,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "ba8754a2-8fc6-41b4-b8bb-6971d34ac2ef",
+      "name": "إدارة الحملات الإعلانية",
+      "category_id": "249d2034-392e-4dd2-a8aa-028cbbd738b6",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "",
+          "price": "السعر حسب الطلب"
+        }
+      ],
+      "badge": "",
+      "icon_url": "",
+      "cover_url": "",
+      "accent": "#cd1686",
+      "visible": true,
+      "featured": false,
+      "sort": 68,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "7f0d63ac-cf78-4ff4-b310-14be77286f39",
+      "name": "إنشاء المتاجر الإلكترونية",
+      "category_id": "249d2034-392e-4dd2-a8aa-028cbbd738b6",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "",
+          "price": "السعر حسب المشروع"
+        }
+      ],
+      "badge": "",
+      "icon_url": "",
+      "cover_url": "",
+      "accent": "#cd1686",
+      "visible": true,
+      "featured": false,
+      "sort": 69,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "69386550-bd72-44f4-ad29-4d5c3a4ba9ec",
+      "name": "تصميم وتطوير المواقع الإلكترونية",
+      "category_id": "249d2034-392e-4dd2-a8aa-028cbbd738b6",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "",
+          "price": "السعر حسب المشروع"
+        }
+      ],
+      "badge": "",
+      "icon_url": "",
+      "cover_url": "",
+      "accent": "#cd1686",
+      "visible": true,
+      "featured": false,
+      "sort": 70,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "135aef9a-9c82-4cee-bb76-de744f154df3",
+      "name": "تحسين النشاط على خرائط Google",
+      "category_id": "249d2034-392e-4dd2-a8aa-028cbbd738b6",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "",
+          "price": "السعر حسب الطلب"
+        }
+      ],
+      "badge": "",
+      "icon_url": "",
+      "cover_url": "",
+      "accent": "#cd1686",
+      "visible": true,
+      "featured": false,
+      "sort": 71,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    },
+    {
+      "id": "7582ed5a-0e41-495b-9c58-bf57ffcec6ea",
+      "name": "جميع خدمات الميديا والتسويق الرقمي",
+      "category_id": "249d2034-392e-4dd2-a8aa-028cbbd738b6",
+      "summary": "",
+      "details": "",
+      "plans": [
+        {
+          "label": "",
+          "price": "السعر حسب الطلب"
+        }
+      ],
+      "badge": "",
+      "icon_url": "",
+      "cover_url": "",
+      "accent": "#cd1686",
+      "visible": true,
+      "featured": false,
+      "sort": 72,
+      "created_at": "2026-10-05T16:11:35.550546+00:00",
+      "updated_at": "2026-10-05T16:11:35.550546+00:00"
+    }
+  ],
+  "categories": [
+    {
+      "id": "c8ed94e0-241c-483e-83a1-4c9a27ae919a",
+      "name": "الذكاء الاصطناعي والتقنية",
+      "sort": 1,
+      "created_at": "2026-10-05T15:58:18.427226+00:00"
+    },
+    {
+      "id": "f1d4fbe8-d91a-440c-8d94-e656319df95f",
+      "name": "التصميم والإبداع",
+      "sort": 2,
+      "created_at": "2026-10-05T15:58:18.427226+00:00"
+    },
+    {
+      "id": "a1f35736-993f-4ee2-87cf-b68c514fa24f",
+      "name": "Microsoft و Windows",
+      "sort": 3,
+      "created_at": "2026-10-05T15:58:18.427226+00:00"
+    },
+    {
+      "id": "3b64c9b8-ec97-4a0a-9717-a410200e5f0b",
+      "name": "البرامج الهندسية والاحترافية",
+      "sort": 4,
+      "created_at": "2026-10-05T15:58:18.427226+00:00"
+    },
+    {
+      "id": "9c492b99-7ad6-4773-a2f4-5a74489c6584",
+      "name": "VPN والتخزين السحابي",
+      "sort": 5,
+      "created_at": "2026-10-05T15:58:18.427226+00:00"
+    },
+    {
+      "id": "efd01202-4862-4ec9-b752-7079c544caf6",
+      "name": "LinkedIn",
+      "sort": 6,
+      "created_at": "2026-10-05T15:58:18.427226+00:00"
+    },
+    {
+      "id": "7f5ab153-134f-4526-9f4c-cf46ccdcbdc5",
+      "name": "التعليم",
+      "sort": 7,
+      "created_at": "2026-10-05T15:58:18.427226+00:00"
+    },
+    {
+      "id": "249d2034-392e-4dd2-a8aa-028cbbd738b6",
+      "name": "الخدمات الرقمية والتسويق",
+      "sort": 8,
+      "created_at": "2026-10-05T16:10:56.664186+00:00"
+    }
+  ],
+  "settings": [
+    {
+      "key": "whatsapp",
+      "value": "963968747231"
+    },
+    {
+      "key": "announcement",
+      "value": ""
+    }
+  ]
+}
